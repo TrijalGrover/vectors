@@ -105,13 +105,13 @@ $$
 \hat{i} & \hat{j} & \hat{k} \\
 x_1 & y_1 & z_1 \\
 x_2 & y_2 & z_2
-\end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k} = |\vec{A}||\vec{B}|\hat{n}
+\end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k} = |\vec{A}||\vec{B}|\sin\theta\hat{n}
 $$
 
 where $\hat{n}$ is a unit vector pointing along a direction perpendicular to the plane of $\vec{A}$ and $\vec{B}$.
 
 > [!NOTE]
-> There exist two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $-\hat{n}$.
+> There are two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $-\hat{n}$.
 <br>
 
 #### Magnitude Form
@@ -123,9 +123,9 @@ $$
 $$
 
 > [!NOTE]
-> When $\theta = 0^\circ$, the cross product is a zero vector, i.e, $\vec{0}$.<br>
-> If $\vec{A}$ and $\vec{B}$ are collinear vectors, i.e, $\vec{A} = \lambda\vec{B}$, then the cross product is always a zero vector, $\vec{0}$.<br>
-> The cross product operation is not commutative, i.e, $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$.
+> When $\theta = 0^\circ$, the cross product is a zero vector, i.e., $\vec{0}$.<br>
+> If $\vec{A}$ and $\vec{B}$ are collinear vectors, i.e., $\vec{A} = \lambda\vec{B}$, then the cross product is always a zero vector, $\vec{0}$.<br>
+> The cross product operation is not commutative, i.e., $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$.
 
 ---
 
