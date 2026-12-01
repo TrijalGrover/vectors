@@ -6,7 +6,7 @@ A Python program that uses object-oriented programming to implement a vector cla
 
 This project implements a vector class in Python using object-oriented programming. It supports operations for basic vector arithmetic such as addition, subtraction, scalar multiplication, dot and cross products, and vector projections.
 
-It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and also creating vectors from direction cosines
+It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and creating vectors from direction cosines
 
 ## Features
 
@@ -115,7 +115,6 @@ where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $
 
 > [!NOTE]
 > There are two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $-\hat{n}$.
-<br>
 
 #### Magnitude Form
 
@@ -128,7 +127,7 @@ $$
 > [!NOTE]
 > When $\theta = 0^\circ$, the cross product is a zero vector, i.e., $\vec{0}$.<br>
 > If $\vec{A}$ and $\vec{B}$ are collinear vectors, i.e., $\vec{A} = \lambda\vec{B}$, then the cross product is always a zero vector $\vec{0}$.<br>
-> The cross product operation is not commutative, i.e., $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$. Instead, $\vec{A}\times \vec{B} = -(\vec{B}\times \vec{A})$
+> The cross product operation is not commutative, i.e., $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$. Instead, $\vec{A}\times \vec{B} = -(\vec{B}\times \vec{A})$.
 
 ---
 
@@ -196,4 +195,4 @@ where $\alpha$, $\beta$ and $\gamma$ are the angles the vector makes with the $x
 
 > [!NOTE]
 > The angles $\alpha$, $\beta$ and $\gamma$ must satisfy the following relationship: $\boxed{\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1}$ <br>
-> This is because these terms represent the components of a unit vector, whose magnitude must always equal 1.
+> This is because the direction cosines are the components of a unit vector, whose magnitude must always equal 1.
