@@ -35,8 +35,6 @@ $$
 $$
 
 where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $x_2$, $y_2$ and $z_2$ are the individual components of $\vec{B}$.
-<br>
-<br>
 ---
 
 ### Scalar Multiplication
