@@ -158,5 +158,5 @@ $$
 Rearranging, we can obtain:
 
 $$
-\theta = \cos^{-1}\frac{\vec{A}\cdot \vec{B}}{|\vec{A}||\vec{B}|}
+\theta = \cos^{-1}(\frac{\vec{A}\cdot \vec{B}}{|\vec{A}||\vec{B}|})
 $$
