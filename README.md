@@ -103,8 +103,14 @@ $$
 \hat{i} & \hat{j} & \hat{k} \\
 x_1 & y_1 & z_1 \\
 x_2 & y_2 & z_2
-\end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k}
+\end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k} = |\vec{A}||\vec{B}|\hat{n}
 $$
+
+where $\hat{n}$ is a unit vector pointing along a direction perpendicular to the plane of $\vec{A}$ and $\vec{B}$.
+
+> ![NOTE]
+> There exist two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $\hat{-n}$.
+<br>
 
 #### Magnitude Form
 
@@ -115,6 +121,7 @@ $$
 $$
 
 > [!NOTE]
+> When $\theta = 90^\circ$
 > The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$
 
 ### Vector Projection
