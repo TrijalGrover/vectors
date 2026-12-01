@@ -328,7 +328,7 @@ No unit vector exists for a zero vector, division by zero.
 ```
 
 > [!NOTE]
-> The class will print a warning when the `unit()` method is used on a zero vector; in this case, a zero vector will always be returned.
+> The class will print a warning when the `unit()` method is used on a zero vector. In this case, a zero vector will always be returned.
 
 ---
 
@@ -366,3 +366,32 @@ print(X2)
 
 ---
 
+### Vector Projections
+
+The projection of a vector onto another can be obtained by using the `project()` method. The second argument is optional. If it is set to `True`, the method will return the projection in vector form.
+
+#### Examples
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+B = vector(4, 5, 6)
+
+P1 = A.project(B)
+P2 = B.project(A, True)
+
+print(P1)
+print(P2)
+```
+
+#### Output
+
+```text
+3.6467384467084143
+(2.285714285714286 4.571428571428572 6.857142857142858)
+```
+
+> [!NOTE]
+> For two vectors `A` and `B`, `A.project(B)` is the projection of A onto B, whereas `B.project(A)` is the projection of B onto A.
+> If the vector used in the `project()` argument is a zero vector, either `0` (if the second argument is `False`) or a zero vector `(0, 0, 0)` (if the second argument is `True`) will be returned.
