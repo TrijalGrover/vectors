@@ -41,7 +41,7 @@ where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $
 The magnitude of a vector $\vec{A}$ is calculated using the following formula:
 
 $$
-\left|\vec{A}\right|\ =\ \vec{x^{2}+y^{2}+z^{2}}
+\left|\vec{A}\right|\ = \sqrt{x^{2}+y^{2}+z^{2}}
 $$
 
 where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
