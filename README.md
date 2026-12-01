@@ -6,7 +6,7 @@ A Python program that uses object-oriented programming to implement a vector cla
 
 This project implements a vector class in Python using object-oriented programming. It supports operations for basic vector arithmetic such as addition, subtraction, scalar multiplication, dot and cross products, and vector projections.
 
-It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors and checking orthogonality.
+It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and also creating vectors from direction cosines
 
 ## Features
 
@@ -21,6 +21,7 @@ This class supports the following operations:
 - Scalar and vector projection
 - Calculating the angle between two vectors
 - Checking vector orthogonality
+- Creating vectors from direction cosines
 
 ## Mathematical Theory
 
@@ -182,3 +183,13 @@ $$
 $$
 
 This is because the $\cos\theta$ term in the dot product formula can only equal 0 if $\theta = 90^\circ$.
+
+### Determining Vectors from Direction Cosines
+
+It is possible to determine a vector from its direction cosines, due to the following relationship:
+
+$$
+\vec{A} = |\vec{A}|\cos\alpha\hat{i} + |\vec{A}|\cos\beta\hat{j} + |\vec{A}|\cos\gamma\hat{k}
+$$
+
+where $\alpha$, $\beta$ and $\gamma$ are the angles the vector makes with the $x$, $y$ and $z$ axes respectively.
