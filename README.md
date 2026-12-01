@@ -275,3 +275,27 @@ print(B * -3) # scalars can be multiplied on either side of a vector
 (2 4 6)
 (-12 -15 -18)
 ```
+
+---
+
+### Magnitude
+
+The magnitude of a vector can be obtained by using the `magnitude()` method.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+
+print(A.magnitude())
+```
+
+#### Output
+
+```text
+3.7416573867739413
+```
+
+---
