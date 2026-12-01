@@ -94,9 +94,6 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
 The cross product of two vectors $\vec{A}$ and $\vec{B}$ gives a vector which is perpendicular to the plane that these vectors lie upon.
 
-> [!NOTE]
-> The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$
-
 #### Determinant Form
 
 The cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
@@ -110,6 +107,15 @@ x_2 & y_2 & z_2
 $$
 
 #### Magnitude Form
+
+The magnitude of the cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
+
+$$
+|\vec{A}\times \vec{B}| = |\vec{A}||\vec{B}|\sin\theta
+$$
+
+> [!NOTE]
+> The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$
 
 ### Vector Projection
 
