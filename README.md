@@ -393,5 +393,5 @@ print(P2)
 ```
 
 > [!NOTE]
-> For two vectors `A` and `B`, `A.project(B)` is the projection of A onto B, whereas `B.project(A)` is the projection of B onto A.
+> For two vectors `A` and `B`, `A.project(B)` is the projection of A onto B, whereas `B.project(A)` is the projection of B onto A. <br>
 > If the vector used in the `project()` argument is a zero vector, either `0` (if the second argument is `False`) or a zero vector `(0, 0, 0)` (if the second argument is `True`) will be returned.
