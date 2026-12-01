@@ -96,7 +96,7 @@ The cross product of two vectors $\vec{A}$ and $\vec{B}$ gives a vector which is
 
 #### Determinant Form
 
-The cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
+The cross product of $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
 
 $$
 \vec{A}\times \vec{B} = \begin{bmatrix}
@@ -108,7 +108,7 @@ $$
 
 #### Magnitude Form
 
-The magnitude of the cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
+The magnitude of the cross product of $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
 
 $$
 |\vec{A}\times \vec{B}| = |\vec{A}||\vec{B}|\sin\theta
