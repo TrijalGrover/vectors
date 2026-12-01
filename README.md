@@ -69,5 +69,5 @@ $$
 Additionally, the vector projection can be determined by multiplying the projection with the unit vector of $\mathbf{B}$. This is represented in the following equation:
 
 $$
-\vec{P} = \mathbf{P_{scalar}}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{B}
+\vec{P} = \mathbf{P_{scalar}}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{{\mathbf{B}}
 $$
