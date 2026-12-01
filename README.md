@@ -27,7 +27,7 @@ This class supports the following operations:
 Two vectors, $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combining their corresponding components. This is represented in the following equations:
 
 $$
-\mathbf{A} + \mathbf{B} = ($x$ + $l$)\hat{i} + ($y$ + $m$)\hat{i} + ($z$ + $z$)\hat{i}
+\mathbf{A} + \mathbf{B} = (x + l)\hat{i} + (y + m)\hat{j} + (z + z)\hat{k}
 $$
 
 ### Magnitudes
