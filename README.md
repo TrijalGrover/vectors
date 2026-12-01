@@ -425,3 +425,27 @@ No angle exists for this pair of vectors, division by zero.
 
 > [!NOTE]
 > The method will print a warning when `getAngleWith()` is used if either vector is a zero vector. In this case, a `0` will always be returned.
+
+### Vector Orthogonality
+
+The orthogonality of a pair of vectors can be checked by using the `isOrthogonalTo()` method.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 0, 0)
+B = vector(0, 2, 0)
+C = vector(3, 4, 6)
+
+print(A.isOrthogonalTo(B))
+print(B.isOrthogonalTo(C))
+```
+
+#### Output
+
+```text
+True
+False
+```
