@@ -63,11 +63,11 @@ where $\hat{\mathbf{A}}$ is the unit vector of $\mathbf{A}$.
 The scalar projection of a vector $\mathbf{A}$ onto a vector $\mathbf{B}$ is calculated using the following formula:
 
 $$
-P_scalar = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}
+P_{scalar} = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}
 $$
 
 Additionally, the vector projection can be determined by multiplying the projection with the unit vector of $\mathbf{B}$. This is represented in the following equation:
 
 $$
-\mathbf{P} = |\mathbf{P}|\cdot \hat{\mathbf{B}} = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}\cdot \hat{\mathbf{B}}
+\mathbf{P} = |\mathbf{P_{scalar}}|\cdot \hat{\mathbf{B}} = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}\cdot \hat{\mathbf{B}}
 $$
