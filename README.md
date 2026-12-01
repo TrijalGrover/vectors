@@ -149,7 +149,7 @@ $$
 
 ### Angle Between Two Vectors
 
-The angle between two vectors can be calculated by using the properties of their dot product. We already know the following formula:
+The angle between two vectors can be calculated by using the properties of their dot product. From the following formula:
 
 $$
 \vec{A}\cdot \vec{B} = |\vec{A}||\vec{B}|\cos\theta
@@ -159,4 +159,16 @@ Rearranging, we can obtain:
 
 $$
 \theta = \cos^{-1}\left(\frac{\vec{A}\cdot \vec{B}}{|\vec{A}||\vec{B}|}\right)
+$$
+
+Alternately, it can also be calculated by using the properties of their cross product. From the following formula:
+
+$$
+|\vec{A}\times \vec{B}| = |\vec{A}||\vec{B}|\sin\theta
+$$
+
+Rearranging, we can obtain:
+
+$$
+\theta = \sin^{-1}\left(\frac{|\vec{A}\times \vec{B}|}{|\vec{A}||\vec{B}|}\right)
 $$
