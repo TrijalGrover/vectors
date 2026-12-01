@@ -28,7 +28,9 @@ Two vectors, $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combin
 
 $$
 \mathbf{A} + \mathbf{B} = (x + l)\hat{i} + (y + m)\hat{j} + (z + n)\hat{k}
+$$
 
+$$
 \mathbf{A} - \mathbf{B} = (x - l)\hat{i} + (y - m)\hat{j} + (z - n)\hat{k}
 $$
 
