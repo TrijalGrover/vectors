@@ -196,3 +196,27 @@ where $\alpha$, $\beta$ and $\gamma$ are the angles the vector makes with the $x
 > [!NOTE]
 > The angles $\alpha$, $\beta$ and $\gamma$ must satisfy the following relationship: $\boxed{\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1}$ <br>
 > This is because the direction cosines are the components of a unit vector, whose magnitude must always equal 1.
+
+## Usage
+
+### Creating Vectors
+
+Vectors can be created by passing their three components into the `vector` class.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+B = vector(4, 5, 6)
+C = A + B
+
+print(C)
+```
+
+#### Output
+
+```text
+5 7 9
+```
