@@ -66,6 +66,7 @@ $$
 
 where $\hat{A}$ is the unit vector of $\vec{A}$.
 
+> [!NOTE]
 > **Note**: The unit vector of a zero vector is undefined due to division by zero.
 
 ### Dot Product
