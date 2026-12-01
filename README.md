@@ -51,10 +51,10 @@ where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
 The unit vector of a vector $\vec{A}$ is obtained by dividing it by its magnitude, $|\vec{A}|$. This is represented in the following equation:
 
 $$
-\hat{\vec{A}} = \frac{\vec{A}}{|\vec{A}|}
+\hat{A} = \frac{\vec{A}}{|\vec{A}|}
 $$
 
-where $\hat{\mathbf{A}}$ is the unit vector of $\vec{A}$.
+where $\hat{A}$ is the unit vector of $\vec{A}$.
 
 #### Note: The unit vector of a zero vector is undefined due to division by zero.
 
@@ -69,5 +69,5 @@ $$
 Additionally, the vector projection can be determined by multiplying the projection with the unit vector of $\mathbf{B}$. This is represented in the following equation:
 
 $$
-\vec{P} = \mathbf{P_{scalar}}\cdot \hat{\mathbf{B}} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{\mathbf{B}}
+\vec{P} = \mathbf{P_{scalar}}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{B}
 $$
