@@ -41,8 +41,10 @@ where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $
 A vector $\vec{A}$ can be multiplied by some scalar $k$ to obtain a new vector whose components are each multiplied by $k$. This is represented in the following equation:
 
 $$
-k\vec{A} = k(x\hat{i} + y\hat{j} + z\hat{k}) = (k\cdot x)\hat{i} + (k\cdot y)\hat{i} + (k\cdot z)\hat{i}
+k\vec{A} = k(x\hat{i} + y\hat{j} + z\hat{k}) = (k\cdot x)\hat{i} + (k\cdot y)\hat{j} + (k\cdot z)\hat{k}
 $$
+
+where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
 
 ### Magnitudes
 
