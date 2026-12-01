@@ -22,6 +22,14 @@ This class supports the following operations:
 
 ## Mathematical Theory
 
+### Vector Addition and Subtraction
+
+Two vectors, $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combining their corresponding components. This is represented in the following equations:
+
+$$
+\mathbf{A} + \mathbf{B} = ($x$ + $l$)\hat{i} + ($y$ + $m$)\hat{i} + ($z$ + $z$)\hat{i}
+$$
+
 ### Magnitudes
 
 The magnitude of a vector $\mathbf{A}$ is calculated using the following formula:
