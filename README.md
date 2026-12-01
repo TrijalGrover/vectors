@@ -242,11 +242,12 @@ D = A - B
 print("Subtracted result:", D)
 ```
 
----
-
 #### Output
 
 ```text
 Added result: (5 7 9)
 Subtracted result: (-3 -3 -3)
 ```
+
+---
+
