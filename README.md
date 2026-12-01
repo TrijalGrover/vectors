@@ -27,5 +27,5 @@ This class supports the following operations:
 The magnitude of a vector **A** is calculated using the following formula:
 
 $$
-\lVert \mathbf{A} \rVert = \sqrt{x^{2}+y^{2}+z^{2}}
+\left|A\right|\ =\ \sqrt{x^{2}+y^{2}+z^{2}}
 $$
