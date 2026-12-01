@@ -62,5 +62,5 @@ The projection of a vector $\mathbf{A}$ on a vector $\mathbf{B}$ is calculated u
 
 
 $$
-proj = \frac{\mathbf{A}\cdot \mathbf{B}}{|mathbf{B}|}
+proj = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}
 $$
