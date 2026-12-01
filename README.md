@@ -92,9 +92,14 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
 ### Cross Product
 
-The cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
+The cross product of two vectors $\vec{A}$ and $\vec{B}$ gives a vector which is perpendicular to the plane that these vectors lie upon.
+
+> [!NOTE]
+> The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$
 
 #### Determinant Form
+
+The cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
 
 $$
 \vec{A}\times \vec{B} = \begin{bmatrix}
@@ -103,6 +108,8 @@ x_1 & y_1 & z_1 \\
 x_2 & y_2 & z_2
 \end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k}
 $$
+
+#### Magnitude Form
 
 ### Vector Projection
 
