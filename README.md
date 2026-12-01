@@ -75,7 +75,7 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 
 > [!NOTE]
 > The unit vector of a zero vector is undefined due to division by zero.
-<br>
+
 ---
 
 ### Dot Product
