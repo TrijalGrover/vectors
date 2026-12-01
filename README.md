@@ -253,3 +253,25 @@ Subtracted result: (-3 -3 -3)
 
 ---
 
+### Scalar Multiplication
+
+Vectors can be multiplied by a scalar by simply using the `*` operator in Python.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+B = vector(4, 5, 6)
+
+print(2 * A)
+print(B * -3) # scalars can be multiplied on either side of a vector
+```
+
+#### Output
+
+```text
+(2 4 6)
+(-12 -15 -18)
+```
