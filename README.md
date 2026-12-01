@@ -34,6 +34,8 @@ $$
 \mathbf{A} - \mathbf{B} = (x - l)\hat{i} + (y - m)\hat{j} + (z - n)\hat{k}
 $$
 
+where x, y and z are the individual components of $\mathbf{A}$ and l, m and n are the individual components of $\mathbf{B}$.
+
 ### Magnitudes
 
 The magnitude of a vector $\mathbf{A}$ is calculated using the following formula:
