@@ -30,4 +30,4 @@ $$
 \left|A\right|\ =\ \sqrt{x^{2}+y^{2}+z^{2}}
 $$
 
-where $x%, $y$ and $z% respectively are the individual components of $A$.
+where $x$, $y$ and $z%$respectively are the individual components of $A$.
