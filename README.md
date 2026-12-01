@@ -34,7 +34,7 @@ $$
 \mathbf{A} - \mathbf{B} = (x_1 - x_2)\hat{i} + (y_1 - y_2)\hat{j} + (z_1 - z_2)\hat{k}
 $$
 
-where $x1$, $y1$ and $z1$ are the individual components of $\mathbf{A}$ and $x2$, $y2$ and $z2$ are the individual components of $\mathbf{B}$.
+where $x_1$, $y_1$ and $z_1$ are the individual components of $\mathbf{A}$ and $x_2$, $y_2$ and $z_2$ are the individual components of $\mathbf{B}$.
 
 ### Magnitudes
 
