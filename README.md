@@ -210,13 +210,41 @@ from vector import vector
 
 A = vector(1, 2, 3)
 B = vector(4, 5, 6)
-C = A + B
-
-print(C)
+print(A, B)
 ```
 
 #### Output
 
 ```text
-5 7 9
+(1 2 3) (4 5 6)
+```
+
+### Adding and Subtracting Vectors
+
+Vectors can be added and subtracted by simply using the `+` and `-` operators in Python.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+B = vector(4, 5, 6)
+
+# addition
+
+C = A + B
+print("Added result:", C)
+
+# subtraction
+
+D = A - B
+print("Subtracted result:", D)
+```
+
+#### Output
+
+```text
+Added result: (5 7 9)
+Subtracted result: (-3 -3 -3)
 ```
