@@ -73,7 +73,7 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 The dot product of vectors $\vec{A}$ and $\vec{B}$ can be obtained using the following formula:
 
 $$
-\vec{A}\cdot \vec{B} = |\vec{A}\||\vec{B}|\cos\left(\theta\right)
+\vec{A}\cdot \vec{B} = |\vec{A}\|\cdot |\vec{B}|\cos\theta
 $$
 
 
