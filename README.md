@@ -35,6 +35,7 @@ $$
 $$
 
 where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $x_2$, $y_2$ and $z_2$ are the individual components of $\vec{B}$.
+
 ---
 
 ### Scalar Multiplication
@@ -46,8 +47,7 @@ k\vec{A} = k(x\hat{i} + y\hat{j} + z\hat{k}) = (k\cdot x)\hat{i} + (k\cdot y)\ha
 $$
 
 where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
-<br>
-<br>
+
 ---
 
 ### Magnitudes
@@ -59,8 +59,7 @@ $$
 $$
 
 where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
-<br>
-<br>
+
 ---
 
 ### Unit Vectors (Normalization)
@@ -90,7 +89,7 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
 > [!NOTE]
 > When $\theta = 90^\circ$, the dot product is $0$ as $\cos90^\circ = 0$. Conversely, when $\theta = 0^\circ$, the dot product is simply the product of the magnitudes of $\vec{A}$ and $\vec{B}$ as $\cos0^\circ = 1$.
-<br>
+
 ---
 
 ### Cross Product
@@ -126,6 +125,7 @@ $$
 > [!NOTE]
 > When $\theta = 90^\circ$
 > The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$
+
 ---
 
 ### Vector Projection
@@ -137,8 +137,6 @@ P_{scalar} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}
 $$
 
 The vector projection can then be obtained by multiplying the scalar projection with the unit vector of $\vec{B}$.
-
-$$
 \vec{P} = P_{scalar}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{{B}}
 $$
 <br>
