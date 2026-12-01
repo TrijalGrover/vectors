@@ -36,6 +36,7 @@ $$
 
 where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $x_2$, $y_2$ and $z_2$ are the individual components of $\vec{B}$.
 <br>
+<br>
 
 ### Scalar Multiplication
 
@@ -47,6 +48,7 @@ $$
 
 where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
 <br>
+<br>
 
 ### Magnitudes
 
@@ -57,6 +59,7 @@ $$
 $$
 
 where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
+<br>
 <br>
 
 ### Unit Vectors (Normalization)
@@ -72,6 +75,7 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 > [!NOTE]
 > The unit vector of a zero vector is undefined due to division by zero.
 <br>
+<br>
 
 ### Dot Product
 
@@ -85,6 +89,7 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
 > [!NOTE]
 > When $\theta = 90^\circ$, the dot product is $0$ as $\cos90^\circ = 0$. Conversely, when $\theta = 0^\circ$ the dot product is simply the product of the magnitudes of $\vec{A}$ and $\vec{B}$ as $\cos0^\circ = 1$.
+<br>
 <br>
 
 ### Vector Projection
@@ -100,4 +105,5 @@ The vector projection can then be obtained by multiplying the scalar projection 
 $$
 \vec{P} = P_{scalar}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{{B}}
 $$
+<br>
 <br>
