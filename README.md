@@ -30,4 +30,12 @@ $$
 \left|\mathbf{A}\right|\ =\ \sqrt{x^{2}+y^{2}+z^{2}}
 $$
 
-where $x$, $y$ and $z$ respectively are the individual components of $\mathbf{A}$.
+where $x$, $y$ and $z$ are the individual components of $\mathbf{A}$.
+
+### Unit Vectors (Normalization)
+
+The unit vector of a vector $\mathbf{A}$ is obtained by dividing it by its magnitude. This is represented in the following equation:
+
+$$
+\hat{\mathbf{A}} = \frac{\mathbf{A}}{|\mathbf{A}|} = \frac{$\mathbf{A}$}{\left|\mathbf{A}\right|\}
+$$
