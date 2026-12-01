@@ -329,3 +329,12 @@ No unit vector exists for a zero vector, division by zero.
 
 > [!NOTE]
 > The class will print a warning when the `unit()` method is used on a zero vector; in this case, a zero vector will always be returned.
+
+---
+
+### Dot and Cross Product
+
+The dot and cross products for a pair of vectors can be obtained by using the `dot()` and `cross()` methods.
+
+> [!NOTE]
+> For two vectors `A` and `B`, `A.cross(B)` is equivalent to $\vec{A}\times \vec{B}$ whereas `B.cross(A)` is equivalent to $\vec{B}\times \vec{A}$ 
