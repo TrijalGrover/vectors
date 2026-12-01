@@ -196,4 +196,4 @@ where $\alpha$, $\beta$ and $\gamma$ are the angles the vector makes with the $x
 
 > [!NOTE]
 > The angles $\alpha$, $\beta$ and $\gamma$ must satisfy the following relationship: <br>
-> $\cos^2\alpha + \cos^2\beta + $\cos^2\ = 1$
+> $$\cos^2\alpha + \cos^2\beta + $\cos^2\ = 1$$
