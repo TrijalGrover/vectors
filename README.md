@@ -109,7 +109,7 @@ $$
 where $\hat{n}$ is a unit vector pointing along a direction perpendicular to the plane of $\vec{A}$ and $\vec{B}$.
 
 > ![NOTE]
-> There exist two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $\hat{-n}$.
+> There exist two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $-\hat{n}$.
 <br>
 
 #### Magnitude Form
