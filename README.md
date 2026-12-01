@@ -90,6 +90,18 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 > When $\theta = 90^\circ$, the dot product is $0$ as $\cos90^\circ = 0$. Conversely, when $\theta = 0^\circ$, the dot product is simply the product of the magnitudes of $\vec{A}$ and $\vec{B}$ as $\cos0^\circ = 1$.
 <br>
 
+### Cross Product
+
+The cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
+
+$$
+\vec{A}\times \vec{B} = \begin{bmatrix}
+\hat{i} & \hat{j} & \hat{k} \\
+x_1 & y_1 & z_1 \\
+x_2 & y_2 & z_2
+\end{bmatrix}
+$$
+
 ### Vector Projection
 
 The scalar projection of a vector $\vec{A}$ onto a vector $\vec{B}$ is calculated using the following formula:
