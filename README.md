@@ -299,3 +299,33 @@ print(A.magnitude())
 ```
 
 ---
+
+### Normalization to Unit Vector
+
+A vector can be normalized (to obtain the unit vector) by using the `unit()` method.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+B = vector(-4, -5, 6)
+C = vector(0, 0, 0)
+
+print(A.unit())
+print(B.unit())
+print(C.unit())
+```
+
+#### Output
+
+```text
+(0.2672612419124244 0.5345224838248488 0.8017837257372732)
+(-0.4558423058385518 -0.5698028822981898 0.6837634587578276)
+No unit vector exists for a zero vector, division by zero.
+(0 0 0)
+```
+
+> [!NOTE]
+> The class will print a warning when the `unit()` method is used on a zero vector; in this case, a zero vector will always be returned.
