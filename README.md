@@ -66,7 +66,7 @@ $$
 
 where $\hat{A}$ is the unit vector of $\vec{A}$.
 
-**Note**: The unit vector of a zero vector is undefined due to division by zero.
+> **Note**: The unit vector of a zero vector is undefined due to division by zero.
 
 ### Dot Product
 
@@ -78,7 +78,7 @@ $$
 
 where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
-**Note**: When $\theta = 90^\circ$, the dot product is $0$ as $\cos90^\circ = 0$. Conversely, when $\theta = 0^\circ$ the dot product is simply the product of the magnitudes of $\vec{A}$ and $\vec{B}$ as $\cos0^\circ = 1$.
+> **Note**: When $\theta = 90^\circ$, the dot product is $0$ as $\cos90^\circ = 0$. Conversely, when $\theta = 0^\circ$ the dot product is simply the product of the magnitudes of $\vec{A}$ and $\vec{B}$ as $\cos0^\circ = 1$.
 
 
 ### Vector Projection
