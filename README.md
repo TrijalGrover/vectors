@@ -24,10 +24,10 @@ This class supports the following operations:
 
 ### Magnitudes
 
-The magnitude of a vector $**A**$ is calculated using the following formula:
+The magnitude of a vector $\mathbf{A}$ is calculated using the following formula:
 
 $$
-\left|**A**\right|\ =\ \sqrt{x^{2}+y^{2}+z^{2}}
+\left|$**\mathbf{A}**$\right|\ =\ \sqrt{x^{2}+y^{2}+z^{2}}
 $$
 
-where $x$, $y$ and $z$ respectively are the individual components of $A$.
+where $x$, $y$ and $z$ respectively are the individual components of $\mathbf{A}$.
