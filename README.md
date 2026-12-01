@@ -328,7 +328,7 @@ No unit vector exists for a zero vector, division by zero.
 ```
 
 > [!NOTE]
-> The class will print a warning when the `unit()` method is used on a zero vector. In this case, a zero vector will always be returned.
+> The method will print a warning when `unit()` is used on a zero vector. In this case, a zero vector `(0, 0, 0)` will always be returned.
 
 ---
 
@@ -370,7 +370,7 @@ print(X2)
 
 The projection of a vector onto another can be obtained by using the `project()` method. The second argument is optional. If it is set to `True`, the method will return the projection in vector form.
 
-#### Examples
+#### Example
 
 ```python
 from vector import vector
@@ -395,3 +395,33 @@ print(P2)
 > [!NOTE]
 > For two vectors `A` and `B`, `A.project(B)` is the projection of A onto B, whereas `B.project(A)` is the projection of B onto A. <br>
 > If the vector used in the `project()` argument is a zero vector, either `0` (if the second argument is `False`) or a zero vector `(0, 0, 0)` (if the second argument is `True`) will be returned.
+
+---
+
+### Angle Between Two Vectors
+
+The angle between two vectors can be obtained by using the `getAngleWith()` method.
+
+#### Example
+
+```python
+from vector import vector
+
+A = vector(1, 2, 3)
+B = vector(4, 5, 6)
+C = vector(0, 0, 0)
+
+print(A.getAngleWith(B))
+print(B.getAngleWith(C))
+```
+
+#### Output
+
+```text
+12.933154491899135
+No angle exists for this pair of vectors, division by zero.
+0
+```
+
+> [!NOTE]
+> The method will print a warning when `getAngleWith()` is used if either vector is a zero vector. In this case, a `0` will always be returned.
