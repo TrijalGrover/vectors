@@ -62,5 +62,11 @@ The projection of a vector $\mathbf{A}$ on a vector $\mathbf{B}$ is calculated u
 
 
 $$
-proj = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}
+|\mathbf{P}| = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}
+$$
+
+Additionally, the vector projection can be determined by multiplying the projection with the unit vector of $\mathbf{B}$. This is represented in the following equation:
+
+$$
+\mathbf{P} = |\mathbf{P}|\cdot \hat{\mathbf{B}} = \frac{\mathbf{A}\cdot \mathbf{B}}{|\mathbf{B}|}\cdot \hat{\mathbf{B}}
 $$
