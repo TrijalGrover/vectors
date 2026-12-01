@@ -195,5 +195,5 @@ $$
 where $\alpha$, $\beta$ and $\gamma$ are the angles the vector makes with the $x$, $y$ and $z$ axes respectively.
 
 > [!NOTE]
-> The angles $\alpha$, $\beta$ and $\gamma$ must satisfy the following relationship: $\boxed{<br>\cos^2\alpha + \cos^2\beta + $\cos^2\ = 1}}$ <br>
+> The angles $\alpha$, $\beta$ and $\gamma$ must satisfy the following relationship: $\boxed{\cos^2\alpha + \cos^2\beta + $\cos^2\ = 1}$ <br>
 > This is because each one of these terms represent each component of some unit vector, whose magnitude must always equal 1.
