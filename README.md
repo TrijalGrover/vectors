@@ -123,8 +123,9 @@ $$
 $$
 
 > [!NOTE]
-> When $\theta = 90^\circ$
-> The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$
+> When $\theta = 0^\circ$, the cross product is a zero vector, i.e $\vec{0}$.
+> If $\vec{A}$ and $\vec{B}$ are collinear vectors, i.e $\vec{A} = \lambda\vec{B}$, then the cross product is always a zero vector, $\vec{0}$.
+> The cross product operation is not commutative, i.e $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$.
 
 ---
 
