@@ -27,14 +27,14 @@ This class supports the following operations:
 Two vectors, $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combining their corresponding components. This is represented in the following equations:
 
 $$
-\mathbf{A} + \mathbf{B} = (x + l)\hat{i} + (y + m)\hat{j} + (z + n)\hat{k}
+\mathbf{A} + \mathbf{B} = (x_1 + x_2)\hat{i} + (y_1 + y_2)\hat{j} + (z_1 + z_2)\hat{k}
 $$
 
 $$
-\mathbf{A} - \mathbf{B} = (x - l)\hat{i} + (y - m)\hat{j} + (z - n)\hat{k}
+\mathbf{A} - \mathbf{B} = (x_1 - x_2)\hat{i} + (y_1 - y_2)\hat{j} + (z_1 - z_2)\hat{k}
 $$
 
-where x, y and z are the individual components of $\mathbf{A}$ and l, m and n are the individual components of $\mathbf{B}$.
+where $x1$, $y1$ and $z1$ are the individual components of $\mathbf{A}$ and $x2$, $y2$ and $z2$ are the individual components of $\mathbf{B}$.
 
 ### Magnitudes
 
