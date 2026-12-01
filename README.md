@@ -68,6 +68,15 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 
 #### Note: The unit vector of a zero vector is undefined due to division by zero.
 
+### Dot Product
+
+The dot product of vectors $\vec{A}$ and $\vec{B}$ can be obtained using the following formula:
+
+$$
+\vec{A}\cdot \vec{B} = |\vec{A}\||\vec{B}|\cos\left(\theta\right)
+$$
+
+
 ### Vector Projection
 
 The scalar projection of a vector $\vec{A}$ onto a vector $\vec{B}$ is calculated using the following formula:
@@ -81,3 +90,4 @@ The vector projection can then be obtained by multiplying the scalar projection 
 $$
 \vec{P} = P_{scalar}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{{B}}
 $$
+
