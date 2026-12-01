@@ -82,7 +82,7 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 The dot product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
 
 $$
-\vec{A}\cdot \vec{B} = |\vec{A}\||\vec{B}|\cos\theta
+\vec{A}\cdot \vec{B} = |\vec{A}||\vec{B}|\cos\theta
 $$
 
 where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
@@ -125,7 +125,7 @@ $$
 > [!NOTE]
 > When $\theta = 0^\circ$, the cross product is a zero vector, i.e., $\vec{0}$.<br>
 > If $\vec{A}$ and $\vec{B}$ are collinear vectors, i.e., $\vec{A} = \lambda\vec{B}$, then the cross product is always a zero vector $\vec{0}$.<br>
-> The cross product operation is not commutative, i.e., $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$.
+> The cross product operation is not commutative, i.e., $\vec{A}\times \vec{B} \neq \vec{B}\times \vec{A}$. Instead, $\vec{A}\times \vec{B} = -(\vec{B}\times \vec{A})$
 
 ---
 
