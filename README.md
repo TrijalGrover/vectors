@@ -172,3 +172,9 @@ Rearranging, we can obtain:
 $$
 \theta = \sin^{-1}\left(\frac{|\vec{A}\times \vec{B}|}{|\vec{A}||\vec{B}|}\right)
 $$
+
+# Orthogonality of Two Vectors
+
+Two vectors are orthogonal if they are perpendicular to each other. It is possible to determine whether two vectors are orthogonal by checking the value of their dot product.
+
+$\vec{A}\cdot \vec{B} = 0 <=> \theta = 90^\circ$, as the $\cos\theta$ term in its formula can only = 0 if $\theta = 90^\circ$.
