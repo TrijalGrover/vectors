@@ -36,6 +36,14 @@ $$
 
 where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $x_2$, $y_2$ and $z_2$ are the individual components of $\vec{B}$.
 
+### Scalar Multiplication
+
+A vector $\vec{A}$ can be multiplied by some scalar $k$ to obtain a new vector whose components are each multiplied by $k$. This is represented in the following equation:
+
+$$
+k\vec{A} = k(x\hat{i} + y\hat{j} + z\hat{k}) = k\cdot x\hat{i} + k\cdot y\hat{i} + k\cdot z\hat{i}
+$$
+
 ### Magnitudes
 
 The magnitude of a vector $\vec{A}$ is calculated using the following formula:
