@@ -219,6 +219,8 @@ print(A, B)
 (1 2 3) (4 5 6)
 ```
 
+---
+
 ### Adding and Subtracting Vectors
 
 Vectors can be added and subtracted by simply using the `+` and `-` operators in Python.
