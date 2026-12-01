@@ -73,8 +73,12 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 The dot product of vectors $\vec{A}$ and $\vec{B}$ can be obtained using the following formula:
 
 $$
-\vec{A}\cdot \vec{B} = |\vec{A}\|\cdot |\vec{B}|\cos\theta
+\vec{A}\cdot \vec{B} = |\vec{A}\||\vec{B}|\cos\theta
 $$
+
+where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
+
+#### Note: When $\theta = 90^\circ$ the dot product is $0$ as $\cos90^\circ = 0$, while when $\theta = 0^\circ$ the dot product is simply the product of the magnitudes of $\vec{A}$ and $\vec{B}$ as $\cos0^\circ = 0$
 
 
 ### Vector Projection
