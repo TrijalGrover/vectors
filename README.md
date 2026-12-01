@@ -19,6 +19,8 @@ This class supports the following operations:
 - Dot product
 - Cross product
 - Scalar and vector projection
+- Calculating the angle between two vectors
+- Checking vector orthogonality
 
 ## Mathematical Theory
 
@@ -141,4 +143,20 @@ The vector projection can then be obtained by multiplying the scalar projection 
 
 $$
 \vec{P} = P_{scalar}\cdot \hat{B} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}\cdot \hat{{B}}
+$$
+
+---
+
+### Angle Between Two Vectors
+
+The angle between two vectors can be calculated by using the properties of their dot product. We already know the following formula:
+
+$$
+\vec{A}\cdot \vec{B} = |\vec{A}||\vec{B}|\cos\theta
+$$
+
+Rearranging, we can obtain:
+
+$$
+\theta = \cos^{-1}\frac{\vec{A}\cdot \vec{B}}{|\vec{A}||\vec{B}|}
 $$
