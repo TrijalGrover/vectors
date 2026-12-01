@@ -108,7 +108,7 @@ x_2 & y_2 & z_2
 \end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k} = |\vec{A}||\vec{B}|\sin\theta\hat{n}
 $$
 
-where $\hat{n}$ is a unit vector pointing along a direction perpendicular to the plane of $\vec{A}$ and $\vec{B}$.
+where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $x_2$, $y_2$ and $z_2$ are the individual components of $\vec{B}$, and $\hat{n}$ is a unit vector pointing along a direction perpendicular to the plane of $\vec{A}$ and $\vec{B}$.
 
 > [!NOTE]
 > There are two possible perpendicular directions. If one of them is $\hat{n}$ then the other is $-\hat{n}$.
