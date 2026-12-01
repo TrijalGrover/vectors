@@ -177,4 +177,4 @@ $$
 
 Two vectors are orthogonal if they are perpendicular to each other. It is possible to determine whether two vectors are orthogonal by checking the value of their dot product.
 
-$\vec{A}\cdot \vec{B} = 0 <=> \theta = 90^\circ$, as the $\cos\theta$ term in its formula can only = 0 if $\theta = 90^\circ$.
+$\vec{A}\cdot \vec{B} = 0 \Leftrightarrow \theta = 90^\circ$, as the $\cos\theta$ term in its formula can only = 0 if $\theta = 90^\circ$.
