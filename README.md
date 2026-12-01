@@ -40,4 +40,4 @@ $$
 \hat{\mathbf{A}} = \frac{\mathbf{A}}{|\mathbf{A}|}
 $$
 
-where $$\hat{\mathbf{A}}$$ is the unit vector of $\mathbf{A}$.
+where $\hat{\mathbf{A}}$ is the unit vector of $\mathbf{A}$.
