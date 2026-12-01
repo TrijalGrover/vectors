@@ -55,3 +55,12 @@ $$
 $$
 
 where $\hat{\mathbf{A}}$ is the unit vector of $\mathbf{A}$.
+
+### Vector Projection
+
+The projection of a vector $\mathbf{A}$ on a vector $\mathbf{B}$ is calculated using the following formula:
+
+
+$$
+proj = \frac{\mathbf{A}\cdot \mathbf{B}}{|mathbf{B}|}
+$$
