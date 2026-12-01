@@ -94,12 +94,14 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
 The cross product of vectors $\vec{A}$ and $\vec{B}$ is calculated by using the following formula:
 
+#### Determinant Form
+
 $$
 \vec{A}\times \vec{B} = \begin{bmatrix}
 \hat{i} & \hat{j} & \hat{k} \\
 x_1 & y_1 & z_1 \\
 x_2 & y_2 & z_2
-\end{bmatrix}
+\end{bmatrix} = (y_1z_2 - z_1y_2)\hat{i} - (x_1z_2 - z_1x_2)\hat{j} + (x_1y_2 - y_1x_2)\hat{k}
 $$
 
 ### Vector Projection
