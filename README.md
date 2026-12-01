@@ -37,5 +37,5 @@ where $x$, $y$ and $z$ are the individual components of $\mathbf{A}$.
 The unit vector of a vector $\mathbf{A}$ is obtained by dividing it by its magnitude. This is represented in the following equation:
 
 $$
-\hat{\mathbf{A}} = \frac{\mathbf{A}}{|\mathbf{A}|} = \frac{$\mathbf{A}$}{\left|\mathbf{A}\right|\}
+\hat{\mathbf{A}} = \frac{\mathbf{A}}{|\mathbf{A}|}
 $$
