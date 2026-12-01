@@ -46,6 +46,7 @@ k\vec{A} = k(x\hat{i} + y\hat{j} + z\hat{k}) = (k\cdot x)\hat{i} + (k\cdot y)\ha
 $$
 
 where $x$, $y$ and $z$ are the individual components of $\vec{A}$.
+<br>
 
 ### Magnitudes
 
