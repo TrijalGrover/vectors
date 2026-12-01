@@ -63,7 +63,7 @@ where $\hat{A}$ is the unit vector of $\vec{A}$.
 The scalar projection of a vector $\vec{A}$ onto a vector $\vec{B}$ is calculated using the following formula:
 
 $$
-P_{scalar} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}
+\mathbf{P_{scalar}} = \frac{\vec{A}\cdot \vec{B}}{|\vec{B}|}
 $$
 
 Additionally, the vector projection can be determined by multiplying the projection with the unit vector of $\mathbf{B}$. This is represented in the following equation:
