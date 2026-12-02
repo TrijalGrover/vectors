@@ -4,9 +4,9 @@ A Python program that uses object-oriented programming to implement a vector cla
 
 ## Overview
 
-This project implements a vector class in Python using object-oriented programming. It supports operations for basic vector arithmetic such as addition, subtraction, scalar multiplication, dot and cross products, and vector projections.
+This project implements a vector class in Python using object-oriented programming. It supports operations for basic vector arithmetic such as addition, subtraction and scalar multiplication. 
 
-It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and creating vectors from direction cosines.
+It also supports operations such as dot and cross products, vector projections, calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and creating vectors from direction cosines.
 
 ## Features
 
