@@ -6,7 +6,7 @@ A Python program that uses object-oriented programming to implement a vector cla
 
 This project implements a vector class in Python using object-oriented programming. It supports operations for basic vector arithmetic such as addition, subtraction, scalar multiplication, dot and cross products, and vector projections.
 
-It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and creating vectors from direction cosines
+It also supports calculating the magnitude of a vector, normalization to obtain a unit vector, determining the angle between two vectors, checking orthogonality and creating vectors from direction cosines.
 
 ## Features
 
@@ -97,7 +97,7 @@ where $\theta$ is the angle between $\vec{A}$ and $\vec{B}$.
 
 ### Cross Product
 
-The cross product of two vectors $\vec{A}$ and $\vec{B}$ gives a vector which is perpendicular to the plane that these vectors lie upon.
+The cross product of two vectors $\vec{A}$ and $\vec{B}$ gives a vector which is perpendicular to the plane that these vectors lie in.
 
 #### Determinant Form
 
@@ -161,7 +161,7 @@ $$
 \theta = \cos^{-1}\left(\frac{\vec{A}\cdot \vec{B}}{|\vec{A}||\vec{B}|}\right)
 $$
 
-Alternately, it can also be calculated by using the properties of their cross product. From the following formula:
+Alternatively, it can also be calculated by using the properties of their cross product. From the following formula:
 
 $$
 |\vec{A}\times \vec{B}| = |\vec{A}||\vec{B}|\sin\theta
@@ -454,7 +454,7 @@ False
 
 ### Creating Vectors from Direction Cosines
 
-Vectors can be created from direction cosines using the `fromDirectionCosines()` method. This method takes four arguments: the angles **(in degrees)** with the $x$, $y$ and $z$ axes as well as the magnitude of the vector.
+Vectors can be created from direction cosines using the `fromDirectionCosines()` function. It takes four arguments: the angles **(in degrees)** with the $x$, $y$ and $z$ axes as well as the magnitude of the vector.
 
 #### Example
 
@@ -464,7 +464,7 @@ from vector import fromDirectionCosines
 A = fromDirectionCosines(60, 60, 45, 3)
 print(A)
 
-B = fromDirectionCosines(30, 45, 60, -5)
+B = fromDirectionCosines(30, 45, 60, 5)
 print(B)
 ```
 
@@ -477,4 +477,4 @@ Invalid direction cosines.
 ```
 
 > [!NOTE]
-> When the `fromDirectionCosines()` method is given angles which do not satisfy the direction cosine relationship, the method will print a warning and always return a zero vector `(0 0 0)`
+> When the `fromDirectionCosines()` function is given angles which do not satisfy the direction cosine relationship, it will print a warning and always return a zero vector `(0 0 0)`. Additionally, if a negative value for magnitude is used as an argument, the absolute value will be taken.
