@@ -328,7 +328,7 @@ No unit vector exists for a zero vector, division by zero.
 ```
 
 > [!NOTE]
-> The method will print a warning when `unit()` is used on a zero vector. In this case, a zero vector `(0, 0, 0)` will always be returned.
+> The method will print a warning when `unit()` is used on a zero vector. In this case, a zero vector `(0 0 0)` will always be returned.
 
 ---
 
@@ -394,7 +394,7 @@ print(P2)
 
 > [!NOTE]
 > For two vectors `A` and `B`, `A.project(B)` is the projection of A onto B, whereas `B.project(A)` is the projection of B onto A. <br>
-> If the vector used in the `project()` argument is a zero vector, either `0` (if the second argument is `False`) or a zero vector `(0, 0, 0)` (if the second argument is `True`) will be returned.
+> If the vector used in the `project()` argument is a zero vector, either `0` (if the second argument is `False`) or a zero vector `(0 0 0)` (if the second argument is `True`) will be returned.
 
 ---
 
@@ -450,6 +450,31 @@ True
 False
 ```
 
+---
+
 ### Creating Vectors from Direction Cosines
 
-Vectors can be created from direction cosines using the `fromDirectionCosines()` method. This method takes four arguments: the angles along the $x$, $y$ and $z$ axes as well as the magnitude of the vector.
+Vectors can be created from direction cosines using the `fromDirectionCosines()` method. This method takes four arguments: the angles **(in degrees)** with the $x$, $y$ and $z$ axes as well as the magnitude of the vector.
+
+#### Example
+
+```python
+from vector import fromDirectionCosines
+
+A = fromDirectionCosines(60, 60, 45, 3)
+print(A)
+
+B = fromDirectionCosines(30, 45, 60, -5)
+print(B)
+```
+
+#### Output
+
+```text
+(1.5000000000000004 1.5000000000000004 2.121320343559643)
+Invalid direction cosines.
+(0 0 0)
+```
+
+> [!NOTE]
+> When the `fromDirectionCosines()` method is given angles which do not satisfy the direction cosine relationship, the method will print a warning and always return a zero vector `(0 0 0)`
