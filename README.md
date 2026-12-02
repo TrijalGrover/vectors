@@ -449,3 +449,7 @@ print(B.isOrthogonalTo(C))
 True
 False
 ```
+
+### Creating Vectors from Direction Cosines
+
+Vectors can be created from direction cosines using the `fromDirectionCosines()` method. This method takes four arguments: the angles along the $x$, $y$ and $z$ axes as well as the magnitude of the vector.
