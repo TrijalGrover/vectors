@@ -27,7 +27,7 @@ This class supports the following operations:
 
 ### Vector Addition and Subtraction
 
-Two vectors, $\vec{A}$ and $\vec{B}$, can be added or subtracted by combining their corresponding components. This is represented in the following equations:
+Two vectors, $\vec{A}$ and $\vec{B}$, can be added or subtracted by combining their corresponding components. This operation is represented in the following equations:
 
 $$
 \vec{A} + \vec{B} = (x_1 + x_2)\hat{i} + (y_1 + y_2)\hat{j} + (z_1 + z_2)\hat{k}
@@ -43,7 +43,7 @@ where $x_1$, $y_1$ and $z_1$ are the individual components of $\vec{A}$, while $
 
 ### Scalar Multiplication
 
-A vector $\vec{A}$ can be multiplied by some scalar $k$ to obtain a new vector whose components are each multiplied by $k$. This is represented in the following equation:
+A vector $\vec{A}$ can be multiplied by some scalar $k$ to obtain a new vector whose components are each multiplied by $k$. This operation is represented in the following equation:
 
 $$
 k\vec{A} = k(x\hat{i} + y\hat{j} + z\hat{k}) = (k\cdot x)\hat{i} + (k\cdot y)\hat{j} + (k\cdot z)\hat{k}
